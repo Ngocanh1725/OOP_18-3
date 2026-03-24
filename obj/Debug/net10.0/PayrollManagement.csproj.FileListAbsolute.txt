@@ -1,0 +1,14 @@
+C:\Code\PayrollManagement\bin\Debug\net10.0\PayrollManagement.exe
+C:\Code\PayrollManagement\bin\Debug\net10.0\PayrollManagement.deps.json
+C:\Code\PayrollManagement\bin\Debug\net10.0\PayrollManagement.runtimeconfig.json
+C:\Code\PayrollManagement\bin\Debug\net10.0\PayrollManagement.dll
+C:\Code\PayrollManagement\bin\Debug\net10.0\PayrollManagement.pdb
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.AssemblyInfoInputs.cache
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.AssemblyInfo.cs
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.csproj.CoreCompileInputs.cache
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.dll
+C:\Code\PayrollManagement\obj\Debug\net10.0\refint\PayrollManagement.dll
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.pdb
+C:\Code\PayrollManagement\obj\Debug\net10.0\PayrollManagement.genruntimeconfig.cache
+C:\Code\PayrollManagement\obj\Debug\net10.0\ref\PayrollManagement.dll
